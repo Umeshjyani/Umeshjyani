@@ -39,7 +39,7 @@ I work with **React, Node.js, Microsoft 365 (SPFx), Power Platform, and Azure AI
 
 📊 **FinsoEasy360 – Financial Dashboard**
 Enterprise platform for balance sheet, P&L and cashflow reporting
-🔗 https://schedule-iii.finsensor.ai/
+🔗 https://finsoeasy360.finsensor.ai/
 
 🎫 **Microsoft 365 Ticket System**
 Helpdesk system built with **SPFx + Power Automate**
